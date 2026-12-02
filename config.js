@@ -2,7 +2,7 @@ import os from 'os';
 import path from 'path';
 
 // Ruta dinámica hacia tu Escritorio en OneDrive
-export const ESCRITORIO = path.join(os.homedir(), 'OneDrive', 'Desktop');
+export const ESCRITORIO = path.join(os.homedir(), 'OneDrive', 'Escritorio');
 
 // Carpeta madre de la universidad
 const CARPETA_UNI = path.join(ESCRITORIO, 'UTM');
